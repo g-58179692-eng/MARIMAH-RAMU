@@ -1,0 +1,6 @@
+{
+  "name": "Occupation",
+  "description": "Interactive MediaPipe hand and face gesture ball-throwing game for LS 3.3.1 reading comprehension on Occupations, featuring a live mirror, real-time scoring, interactive analytics charts, and a classroom leaderboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
